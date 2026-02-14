@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="32dp"
+    tools:context=".WelcomeActivity">
+
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AppLogin"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#005697"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="160dp" />
+
+    <TextView
+        android:id="@+id/tvWelcomeGreeting"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¡Bienvenido,"
+        android:textSize="29sp"
+        android:textStyle="bold"
+        android:textColor="#005697"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/tvWelcomeMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:text="usuario@correo.com"
+        android:textSize="29sp"
+        android:textStyle="bold"
+        android:textColor="#005697"
+        android:layout_marginBottom="60dp" />
+
+    <Button
+        android:id="@+id/btnVerPerfil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver Perfil"
+        android:backgroundTint="#005697"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnAjustes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ajustes"
+        android:backgroundTint="#005697"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnCerrarSesion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#005697"
+        android:text="Cerrar Sesión" />
+
+</LinearLayout>
